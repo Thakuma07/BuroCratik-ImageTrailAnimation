@@ -2,6 +2,8 @@
 
 A smooth, GPU-accelerated cursor trail effect that displays images following your mouse movement — inspired by [BuroCratik](https://www.burocratik.com/). Built with vanilla JavaScript and optimized for performance.
 
+<img width="1920" height="1080" alt="Screenshot (256)" src="https://github.com/user-attachments/assets/19f7b4b2-7de1-4985-81d0-2df180a76184" />
+
 ![Preview](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Vanilla JS](https://img.shields.io/badge/Vanilla-JavaScript-yellow)
@@ -233,22 +235,10 @@ php -S localhost:8000
 
 ---
 
-## 📝 License
-
-MIT License — feel free to use in personal and commercial projects.
-
----
-
 ## 🙏 Credits
 
 - Original concept inspired by [BuroCratik](https://www.burocratik.com/)
 - Smooth scrolling by [Lenis](https://github.com/studio-freight/lenis)
 - Developed by [thakuma.dev](https://thakuma.dev)
 
----
 
-## 📬 Contact
-
-For questions or suggestions, reach out via:
-- Website: [thakuma.dev](https://thakuma.dev)
-- GitHub: [@Thakuma07](https://github.com/Thakuma07)
